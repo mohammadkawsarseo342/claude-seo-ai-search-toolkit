@@ -1,0 +1,34 @@
+{
+  "_instructions": "Fill with real facts only. Empty means unknown \u2014 skills must ask, never invent. Record who filled this and when.",
+  "filled_by": "",
+  "filled_on": "",
+  "domain": "",
+  "business_name": "",
+  "business_type": "local | ecommerce | saas | publisher | services | other",
+  "one_sentence_description": "",
+  "market_countries": [],
+  "languages": [],
+  "locations": [],
+  "service_areas": [],
+  "main_offers": [],
+  "target_audience": "",
+  "competitors_named_by_owner": [],
+  "official_profiles": {
+    "google_business_profile": "",
+    "linkedin": "",
+    "youtube": "",
+    "x": "",
+    "facebook": "",
+    "instagram": ""
+  },
+  "search_console_property": "",
+  "bing_webmaster_verified": null,
+  "analytics_tool": "",
+  "ai_crawler_policy": {
+    "training": "allow | block | undecided",
+    "ai_search": "allow | block | undecided",
+    "decided_by": "",
+    "decided_on": ""
+  },
+  "notes": ""
+}

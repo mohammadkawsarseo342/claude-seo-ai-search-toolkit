@@ -1,0 +1,45 @@
+{
+  "_instructions": "SAMPLE DATA \u2014 invented example for shape only. Never present as a real business or real results.",
+  "filled_by": "Sample",
+  "filled_on": "2026-01-01",
+  "domain": "example-plumbing.example",
+  "business_name": "Example Plumbing Co (sample)",
+  "business_type": "local",
+  "one_sentence_description": "Sample: residential plumbing company serving one metro area.",
+  "market_countries": [
+    "US (sample)"
+  ],
+  "languages": [
+    "en"
+  ],
+  "locations": [
+    "Sample City (sample)"
+  ],
+  "service_areas": [],
+  "main_offers": [
+    "Drain cleaning (sample)",
+    "Water heater repair (sample)"
+  ],
+  "target_audience": "Homeowners (sample)",
+  "competitors_named_by_owner": [
+    "Competitor A (sample)"
+  ],
+  "official_profiles": {
+    "google_business_profile": "",
+    "linkedin": "",
+    "youtube": "",
+    "x": "",
+    "facebook": "",
+    "instagram": ""
+  },
+  "search_console_property": "",
+  "bing_webmaster_verified": null,
+  "analytics_tool": "",
+  "ai_crawler_policy": {
+    "training": "allow | block | undecided",
+    "ai_search": "allow | block | undecided",
+    "decided_by": "",
+    "decided_on": ""
+  },
+  "notes": ""
+}
